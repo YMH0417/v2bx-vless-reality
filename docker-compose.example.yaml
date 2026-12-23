@@ -1,0 +1,12 @@
+services:
+  v2bx:
+    image: ghcr.io/wyx2685/v2bx:latest
+    container_name: v2bx
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - /etc/V2bX:/etc/V2bX
+    ulimits:
+      nofile:
+        soft: 999999
+        hard: 999999

@@ -1,0 +1,52 @@
+{
+  "Log": {
+    "Level": "info",
+    "Output": ""
+  },
+  "Cores": [
+    {
+      "Type": "xray",
+      "Log": {
+        "Level": "warning",
+        "AccessPath": "none",
+        "ErrorPath": "/etc/V2bX/error.log"
+      },
+      "AssetPath": "/etc/V2bX/",
+      "DnsConfigPath": "/etc/V2bX/dns.json",
+      "RouteConfigPath": "/etc/V2bX/route.json",
+      "OutboundConfigPath": "/etc/V2bX/custom_outbound.json",
+      "XrayConnectionConfig": {
+        "handshake": 8,
+        "connIdle": 300,
+        "uplinkOnly": 5,
+        "downlinkOnly": 10,
+        "bufferSize": 64
+      }
+    }
+  ],
+  "Nodes": [
+    {
+      "Core": "xray",
+      "ApiHost": "https://panel.example.com",
+      "ApiKey": "REPLACE_WITH_YOUR_XBOARD_SERVER_TOKEN",
+      "NodeID": 1,
+      "NodeType": "vless",
+      "Timeout": 30,
+      "ListenIP": "0.0.0.0",
+      "SendIP": "0.0.0.0",
+      "DeviceOnlineMinTraffic": 20,
+      "ReportMinTraffic": 0,
+      "EnableProxyProtocol": false,
+      "EnableDNS": false,
+      "DNSType": "AsIs",
+      "DisableSniffing": false,
+      "CertConfig": {
+        "CertMode": "none",
+        "RejectUnknownSni": false,
+        "CertDomain": "",
+        "CertFile": "",
+        "KeyFile": ""
+      }
+    }
+  ]
+}

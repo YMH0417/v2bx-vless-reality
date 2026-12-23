@@ -1,0 +1,20 @@
+{
+  "_comment": "Sample Xboard /api/v1/server/UniProxy/config payload for a VLESS + Reality node. Configure these fields in Xboard Admin -> Node Management; V2bX pulls them automatically.",
+  "protocol": "vless",
+  "listen_ip": "0.0.0.0",
+  "server_port": 38443,
+  "network": "tcp",
+  "networkSettings": null,
+  "tls": 2,
+  "flow": "xtls-rprx-vision",
+  "decryption": null,
+  "tls_settings": {
+    "server_name": "www.example.com",
+    "server_port": "443",
+    "public_key": "REPLACE_WITH_REALITY_X25519_PUBLIC_KEY",
+    "private_key": "REPLACE_WITH_REALITY_X25519_PRIVATE_KEY",
+    "short_id": "a1b2c3d4",
+    "allow_insecure": false
+  },
+  "multiplex": null
+}

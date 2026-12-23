@@ -1,0 +1,11 @@
+config/config.json
+config.json
+docker-compose.yaml
+*.key
+*.pem
+*.log
+*.dat
+*.zip
+.env
+.DS_Store
+Thumbs.db

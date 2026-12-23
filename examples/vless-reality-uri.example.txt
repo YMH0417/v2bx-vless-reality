@@ -1,0 +1,2 @@
+# Sanitized VLESS + Reality share URI template (compatible with v2rayN, Shadowrocket, Hiddify, Sing-box)
+vless://00000000-0000-4000-8000-000000000000@node.example.com:38443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.example.com&fp=chrome&pbk=REPLACE_WITH_REALITY_X25519_PUBLIC_KEY&sid=a1b2c3d4&type=tcp#Example-VLESS-Reality
